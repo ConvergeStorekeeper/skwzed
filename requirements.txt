@@ -1,0 +1,30 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Core dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+yfinance>=0.2.0
+PyYAML>=6.0
+requests>=2.31.0
+
+# Development dependencies
+pytest>=7.0.0
+pytest-cov>=4.0.0
+setuptools>=61.0
+wheel
+hypothesis>=6.0.0
+black>=26.0.0,<27
+ruff>=0.1.0
+mypy>=1.0.0
+pandas-stubs>=2.3,<3
+types-requests>=2.31.0
+types-PyYAML>=6.0
+scikit-optimize>=0.10.0
+matplotlib>=3.7.0
+
+# Optional: for Jupyter notebooks
+# jupyter>=1.0.0
+# ipykernel>=6.0.0
+
+# Optional extras (declared in pyproject.toml; also included in dev above):
+#   pip install quant-trading[reporting]   # matplotlib>=3.7.0
+#   pip install quant-trading[bayesian]    # scikit-optimize>=0.10.0
